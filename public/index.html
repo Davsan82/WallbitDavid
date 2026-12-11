@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tu panel personal de saldos, movimientos y mercados de Wallbit.">
+  <meta name="color-scheme" content="dark">
+  <title>Wallbit David · Panel personal</title>
+  <link rel="stylesheet" href="/app.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Saltar al contenido</a>
+  <div id="boot" class="boot"><span class="brand-mark" aria-hidden="true">W</span><p>Cargando tu panel…</p></div>
+  <main id="login" class="login" hidden>
+    <div class="login-intro">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">W</span><span>Wallbit <b>David</b></span></div>
+      <div>
+        <p class="eyebrow"><span></span> PANEL PERSONAL</p>
+        <h1>Tu dinero.<br><em>En perspectiva.</em></h1>
+        <p class="intro-copy">Saldos, actividad e inversiones de Wallbit en un solo panel.</p>
+      </div>
+      <div class="login-foot">Acceso privado <span>·</span> Consultas de solo lectura</div>
+    </div>
+    <div class="login-entry">
+      <form id="login-form" class="login-card">
+        <div class="kicker">ACCESO</div>
+        <h2>Inicia sesión</h2>
+        <p>Conecta tu clave de Wallbit una vez dentro.</p>
+        <label>Correo <input name="email" type="email" autocomplete="username" required placeholder="tu@correo.com"></label>
+        <label>Contraseña <input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="primary" type="submit">Ingresar</button>
+        <p class="form-error" role="alert"></p>
+      </form>
+    </div>
+  </main>
+  <div id="shell" class="shell" hidden>
+    <aside class="rail">
+      <a class="brand" href="#resumen"><span class="brand-mark" aria-hidden="true">W</span><span>Wallbit <b>David</b></span></a>
+      <nav id="nav" aria-label="Navegación principal"></nav>
+      <div class="rail-bottom">
+        <div id="identity" class="identity"></div>
+        <button id="logout" class="quiet">Cerrar sesión</button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="workspace-title">Mi espacio <span>/</span> <strong id="crumb">Resumen</strong></div>
+        <div class="top-actions">
+          <span id="connection-status" class="connection"></span>
+          <button id="sync" class="secondary">Actualizar</button>
+        </div>
+      </header>
+      <main id="content" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
